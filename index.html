@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>🎵 Aventura Educativa Final 🎵</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cursor personalizado -->
+  <div id="custom-cursor">
+    <span>🎵</span>
+  </div>
+
+  <!-- Pantalla de inicio -->
+  <div id="inicio" class="pantalla">
+    <div class="contenedor-inicio">
+      <h1>¡Bienvenido a la Aventura Musical!</h1>
+      <div class="animacion-inicio">
+        <div class="burbuja">⭐</div>
+        <div class="burbuja">🎵</div>
+        <div class="burbuja">🎨</div>
+        <div class="burbuja">1</div>
+        <div class="burbuja">2</div>
+        <div class="burbuja">3</div>
+      </div>
+      <p>¡Aprende con canciones, animales y diversión!</p>
+      <button id="btn-empezar" class="btn-empezar">¡Comenzar la Aventura!</button>
+      <div id="logros-guardados" class="logros-guardados"></div>
+    </div>
+  </div>
+
+  <!-- Menú Principal -->
+  <div id="menu" class="pantalla oculto">
+    <header>
+      <h1>🎵 Elige tu Aventura Musical 🎵</h1>
+      <div id="medallas-jugador" class="medallas-jugador"></div>
+      <button id="btn-musica" class="btn-musica">🔊</button>
+    </header>
+
+    <div class="container">
+      <div class="menu">
+        <div class="juego-card" data-juego="memoria">
+          <div class="card-icon">🎴</div>
+          <h3>Memoria de Formas</h3>
+          <p>Encuentra las parejas</p>
+        </div>
+        <div class="juego-card" data-juego="cancion">
+          <div class="card-icon">🎵</div>
+          <h3>Canción de Números</h3>
+          <p>Canta del 1 al 5</p>
+        </div>
+        <div class="juego-card" data-juego="tesoro">
+          <div class="card-icon">💎</div>
+          <h3>Caza del Tesoro</h3>
+          <p>Encuentra números</p>
+        </div>
+        <div class="juego-card" data-juego="zoo">
+          <div class="card-icon">🦁</div>
+          <h3>Zoológico Musical</h3>
+          <p>Adivina los sonidos</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Juegos -->
+  <div id="juegos-container" class="oculto">
+    <!-- Memoria de Formas -->
+    <div id="memoria" class="juego-seccion">
+      <h2>🎴 ¡Encuentra las Parejas!</h2>
+      <div id="tablero-memoria" class="tablero-memoria"></div>
+      <div class="mensaje-juego" id="msg-memoria"></div>
+      <button class="btn-volver">Volver</button>
+    </div>
+
+    <!-- Canción de Números -->
+    <div id="cancion" class="juego-seccion">
+      <h2>🎵 ¡Canta los Números!</h2>
+      <div class="instrucciones-cancion">Toca los números para escuchar la canción</div>
+      <div id="numeros-cancion" class="numeros-cancion">
+        <div class="numero-cancion" data-numero="1">1</div>
+        <div class="numero-cancion" data-numero="2">2</div>
+        <div class="numero-cancion" data-numero="3">3</div>
+        <div class="numero-cancion" data-numero="4">4</div>
+        <div class="numero-cancion" data-numero="5">5</div>
+      </div>
+      <button id="btn-cancion-completa" class="btn-cancion-completa">🎶 Escuchar Canción Completa</button>
+      <div class="mensaje-juego" id="msg-cancion"></div>
+      <button class="btn-volver">Volver</button>
+    </div>
+
+    <!-- Caza del Tesoro -->
+    <div id="tesoro" class="juego-seccion">
+      <h2>💎 ¡Encuentra el Número!</h2>
+      <div id="escena-tesoro" class="escena-tesoro">
+        <div class="objeto-tesoro" data-numero="1">🌳</div>
+        <div class="objeto-tesoro" data-numero="2">🏠</div>
+        <div class="objeto-tesoro" data-numero="3">🚗</div>
+        <div class="objeto-tesoro" data-numero="4">🐶</div>
+        <div class="objeto-tesoro" data-numero="5">🎈</div>
+      </div>
+      <div id="numero-buscar" class="numero-buscar">¿Dónde está el número 3?</div>
+      <div class="mensaje-juego" id="msg-tesoro"></div>
+      <button class="btn-volver">Volver</button>
+    </div>
+
+    <!-- Zoológico Musical -->
+    <div id="zoo" class="juego-seccion">
+      <h2>🦁 ¿Qué animal es?</h2>
+      <div id="animal-sonido" class="animal-sonido">?</div>
+      <button id="btn-reproducir-sonido" class="btn-reproducir">🔊 Escuchar Sonido</button>
+      <div class="opciones-animales">
+        <div class="opcion-animal" data-animal="leon">🦁</div>
+        <div class="opcion-animal" data-animal="perro">🐶</div>
+        <div class="opcion-animal" data-animal="gato">🐱</div>
+        <div class="opcion-animal" data-animal="vaca">🐮</div>
+        <div class="opcion-animal" data-animal="pajaro">🐦</div>
+        <div class="opcion-animal" data-animal="rana">🐸</div>
+      </div>
+      <div class="mensaje-juego" id="msg-zoo"></div>
+      <button class="btn-volver">Volver</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>🎵 Aventura Educativa - ¡Aprender es Música! 🎵</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
